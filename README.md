@@ -6,13 +6,27 @@
 [![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/muhammed-nihal-parakkallil)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/micropicanto)
 
+![SESSION ACTIVE](https://img.shields.io/badge/SESSION-ACTIVE-39FF74?style=flat-square&labelColor=050D08&logo=linux&logoColor=39FF74) ![MODE](https://img.shields.io/badge/MODE-CYBER_DEFENCE-208A4A?style=flat-square&labelColor=050D08)
+
 </div>
 
-## `$ cat about.txt`
+
+---
+
+## ![$ cat about.txt](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=1900&pause=7000&color=39FF74&background=050D08&width=680&height=47&vCenter=true&repeat=true&lines=%24%20cat%20about.txt)
+
+<sub>`[01] // ABOUT.TXT`</sub>
+
 
 Final-year B.Tech Computer Science and Engineering student at **MEA Engineering College**, Kerala. Aspiring SOC analyst interested in security operations, incident response, cloud security and AI-assisted investigation. I've been interested in cybersecurity since school, and I build projects that make security skills practical and cyber safety accessible.
 
-## `$ ls tools/`
+
+---
+
+## ![$ ls tools/](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2030&pause=7000&color=39FF74&background=050D08&width=680&height=47&vCenter=true&repeat=true&lines=%24%20ls%20tools%2F)
+
+<sub>`[02] // TOOLS/`</sub>
+
 
 <table>
 <tr>
@@ -38,13 +52,19 @@ Final-year B.Tech Computer Science and Engineering student at **MEA Engineering 
 </tr>
 </table>
 
-```text
-[ DEFENCE ]     Alert triage / Incident reporting / Cloud security
-[ RESEARCH ]    AI-assisted SOC / Local models / Threat analysis
-[ AWARENESS ]   Phishing / QR safety / UPI fraud prevention
+```diff
++ [ DEFENCE ]    Alert triage / Incident reporting / Cloud security
++ [ RESEARCH ]   AI-assisted SOC / Local models / Threat analysis
++ [ AWARENESS ]  Phishing / QR safety / UPI fraud prevention
 ```
 
-## `$ ls -la projects/`
+
+---
+
+## ![$ ls -la projects/](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2160&pause=7000&color=39FF74&background=050D08&width=680&height=47&vCenter=true&repeat=true&lines=%24%20ls%20-la%20projects%2F)
+
+<sub>`[03] // PROJECTS/`</sub>
+
 
 | PROJECT | DESCRIPTION | LINKS |
 | :--- | :--- | :--- |
@@ -55,7 +75,13 @@ Final-year B.Tech Computer Science and Engineering student at **MEA Engineering 
 
 > CLICK uses fictional educational scenarios and does not collect real credentials or execute transactions.
 
-## `$ cat credentials.log`
+
+---
+
+## ![$ cat credentials.log](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2290&pause=7000&color=39FF74&background=050D08&width=680&height=47&vCenter=true&repeat=true&lines=%24%20cat%20credentials.log)
+
+<sub>`[04] // CREDENTIALS.LOG`</sub>
+
 
 | ISSUER | VERIFIED LEARNING |
 | :--- | :--- |
@@ -66,18 +92,26 @@ Final-year B.Tech Computer Science and Engineering student at **MEA Engineering 
 
 **[View Credly badge wallet](https://www.credly.com/users/muhammed-nihal-parakkallil)**
 
-## `$ tail -f current_work.log`
 
-- Security operations, incident response and threat analysis.
-- Refining the final-year SOC prototype with my project team.
-- Exploring network and cloud security.
-- Developing cyber-awareness materials for students and the public.
+---
+
+## ![$ tail -f current_work.log](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2420&pause=7000&color=39FF74&background=050D08&width=680&height=47&vCenter=true&repeat=true&lines=%24%20tail%20-f%20current_work.log)
+
+<sub>`[05] // CURRENT_WORK.LOG`</sub>
+
+
+```diff
++ [ ACTIVE ] Security operations, incident response and threat analysis
++ [ BUILD ]  Refining the final-year SOC team prototype
++ [ LEARN ]  Exploring network and cloud security
++ [ SHARE ]  Building accessible cyber-awareness materials
+```
 
 ---
 
 <div align="center">
 
-![Build. Investigate. Defend.](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1300&color=39FF74&center=true&vCenter=true&width=480&height=42&lines=BUILD.+INVESTIGATE.+DEFEND.;SYSTEM+ONLINE+%2F%2F+KEEP+LEARNING)
+![Build. Investigate. Defend.](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1300&color=39FF74&background=050D08&center=true&vCenter=true&width=480&height=42&lines=BUILD.+INVESTIGATE.+DEFEND.;SYSTEM+ONLINE+%2F%2F+KEEP+LEARNING)
 
 <sub>MICROPICANTO / END OF TRANSMISSION</sub>
 
