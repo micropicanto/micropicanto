@@ -1,74 +1,84 @@
 <div align="center">
 
-![MICROPICANTO | Muhammed Nihal P | Cybersecurity and Security Operations](micropicanto-cinema.jpg)
+![Matrix terminal: Muhammed Nihal P, cybersecurity student](matrix-terminal.gif)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammed-nihal-parakkallil-78a518292)
 [![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/muhammed-nihal-parakkallil)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/micropicanto)
 
-<sub>KERALA, INDIA · FINAL-YEAR B.TECH CSE · ASPIRING SOC ANALYST</sub>
-
 </div>
 
----
+## `$ cat about.txt`
 
-## 01 / THE OPENING SEQUENCE
+Final-year B.Tech Computer Science and Engineering student at **MEA Engineering College**, Kerala. Aspiring SOC analyst interested in security operations, incident response, cloud security and AI-assisted investigation. I've been interested in cybersecurity since school, and I build projects that make security skills practical and cyber safety accessible.
 
-> **Muhammed Nihal P** | MEA Engineering College, Perinthalmanna
+## `$ ls tools/`
 
-I'm a final-year Computer Science and Engineering student focused on cyber defence, security operations, cloud security and incident response. My work connects practical security tools with cybercrime awareness and AI-assisted investigation.
+<table>
+<tr>
+<td align="center" width="130"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/python/python-original.svg" alt="Python" width="42" height="42"/><br/><sub><b>Python</b></sub></td>
+<td align="center" width="130"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/javascript/javascript-original.svg" alt="JavaScript" width="42" height="42"/><br/><sub><b>JavaScript</b></sub></td>
+<td align="center" width="130"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/html5/html5-original.svg" alt="HTML5" width="42" height="42"/><br/><sub><b>HTML5</b></sub></td>
+<td align="center" width="130"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/css3/css3-original.svg" alt="CSS3" width="42" height="42"/><br/><sub><b>CSS3</b></sub></td>
+<td align="center" width="130"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="42" height="42"/><br/><sub><b>FastAPI</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="130"><img src="https://img.shields.io/badge/Flask-FFFFFF?style=flat-square&amp;logo=flask&amp;logoColor=000000" alt="Flask" height="28"/><br/><sub><b>Flask</b></sub></td>
+<td align="center" width="130"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/react/react-original.svg" alt="React" width="42" height="42"/><br/><sub><b>React</b></sub></td>
+<td align="center" width="130"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/vitejs/vitejs-original.svg" alt="Vite" width="42" height="42"/><br/><sub><b>Vite</b></sub></td>
+<td align="center" width="130"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/sqlite/sqlite-original.svg" alt="SQLite" width="42" height="42"/><br/><sub><b>SQLite</b></sub></td>
+<td align="center" width="130"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/linux/linux-original.svg" alt="Linux" width="42" height="42"/><br/><sub><b>Linux</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="130"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/kalilinux/kalilinux-original.svg" alt="Kali Linux" width="42" height="42"/><br/><sub><b>Kali Linux</b></sub></td>
+<td align="center" width="130"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/git/git-original.svg" alt="Git" width="42" height="42"/><br/><sub><b>Git</b></sub></td>
+<td align="center" width="130"><img src="https://img.shields.io/badge/GitHub-FFFFFF?style=flat-square&amp;logo=github&amp;logoColor=000000" alt="GitHub" height="28"/><br/><sub><b>GitHub</b></sub></td>
+<td align="center" width="130"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" width="42" height="42"/><br/><sub><b>Google Cloud</b></sub></td>
+<td align="center" width="130"><img src="https://img.shields.io/badge/Vercel-FFFFFF?style=flat-square&amp;logo=vercel&amp;logoColor=000000" alt="Vercel" height="28"/><br/><sub><b>Vercel</b></sub></td>
+</tr>
+</table>
 
 ```text
-┌────────────────────────────────────────────────────┐
-│ SYSTEM : MICROPICANTO         STATUS : LEARNING    │
-│ MODE   : SECURITY OPERATIONS  FOCUS  : DEFENCE     │
-│ REGION : KERALA, INDIA        ROLE   : B.TECH CSE  │
-└────────────────────────────────────────────────────┘
+[ DEFENCE ]     Alert triage / Incident reporting / Cloud security
+[ RESEARCH ]    AI-assisted SOC / Local models / Threat analysis
+[ AWARENESS ]   Phishing / QR safety / UPI fraud prevention
 ```
 
-## 02 / TECHNOLOGY CONTROL ROOM
+## `$ ls -la projects/`
 
-![Technology stack: Python, JavaScript, HTML5, CSS3, FastAPI, Flask, React, Vite, SQLite, Linux, Kali Linux, Git, GitHub, Google Cloud, Vercel](cinema-skills.png)
+| PROJECT | DESCRIPTION | LINKS |
+| :--- | :--- | :--- |
+| **CLICK** | Cyber fraud awareness exhibition. Helped build phishing, QR and UPI demos and coached juniors for the CLICK District Conclave 2026 in collaboration with Kerala Police. | [Source](https://github.com/micropicanto/CLICK) · [Live site](https://click-j5xn.onrender.com) |
+| **AI-Assisted SOC Incident Investigation** | Final-year team prototype with rule-based triage, structured investigation reports, FastAPI, React and optional local model explanations. | Academic project |
+| **CLICK Phishing Awareness Lab** | Safe, fictional browser-based lessons on phishing warning signs and reporting. | [Source](https://github.com/micropicanto/CLICK-Phishing-Lab) |
+| **Movie Ticket Booking System** | Academic web project for browsing films and simulated ticket bookings. | [Source](https://github.com/micropicanto/MOVIE-BOOKING-DATABASE-PROJECT) |
 
-**Current security focus:** alert triage, incident reporting, network security, defensive automation, phishing and cloud security. Exploring local AI models using Ollama.
+> CLICK uses fictional educational scenarios and does not collect real credentials or execute transactions.
 
-## 03 / FEATURE PRESENTATIONS
+## `$ cat credentials.log`
 
-| PROJECT | FIELD NOTES |
+| ISSUER | VERIFIED LEARNING |
 | :--- | :--- |
-| **CLICK** · Cyber Fraud Exhibition | Helped build phishing, QR fraud and UPI awareness stations for the CLICK District Conclave 2026 and coached junior volunteers in collaboration with Kerala Police. [Source](https://github.com/micropicanto/CLICK) · [Live website](https://click-j5xn.onrender.com) |
-| **AI-Assisted SOC Incident Investigation** | Final-year team prototype for rule-based alert triage, structured incident reports, local AI-assisted explanations and a React/FastAPI dashboard. |
-| **CLICK Phishing Awareness Lab** | Browser-based, fictional learning scenarios to teach URL verification, social engineering warning signs and reporting. [Source](https://github.com/micropicanto/CLICK-Phishing-Lab) |
-| **Movie Ticket Booking System** | Academic frontend project demonstrating movie browsing, seat selection and simulated booking flows. [Source](https://github.com/micropicanto/MOVIE-BOOKING-DATABASE-PROJECT) |
+| ![Google](https://img.shields.io/badge/Google-FFFFFF?style=flat-square&logo=google&logoColor=4285F4) | Cybersecurity Professional Certificate · IT Support Professional Certificate · AI Essentials |
+| ![Google Cloud](https://img.shields.io/badge/Google_Cloud-FFFFFF?style=flat-square&logo=googlecloud&logoColor=4285F4) | Security Command Center · Cloud Architecture · App Deployment · Gemini and Imagen |
+| ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white) | Introduction to Cybersecurity |
+| ![NASA](https://img.shields.io/badge/NASA-0B3D91?style=flat-square&logo=nasa&logoColor=white) | Open Science 101 · Open Science Essentials |
 
-> **Ethical development:** CLICK’s controlled simulations do not collect real credentials or perform transactions.
+**[View Credly badge wallet](https://www.credly.com/users/muhammed-nihal-parakkallil)**
 
-## 04 / CREDENTIAL ARCHIVE
+## `$ tail -f current_work.log`
 
-| ISSUER | CREDENTIALS |
-| :--- | :--- |
-| ![Google](https://img.shields.io/badge/Google-FFFFFF?style=for-the-badge&logo=google&logoColor=4285F4) | Google Cybersecurity Professional Certificate · Google IT Support Professional Certificate · Google AI Essentials |
-| ![Google Cloud](https://img.shields.io/badge/Google_Cloud-FFFFFF?style=for-the-badge&logo=googlecloud&logoColor=4285F4) | Security Command Center · Cloud Architecture · App Deployment · Gemini and Imagen |
-| ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white) | Introduction to Cybersecurity |
-| ![NASA](https://img.shields.io/badge/NASA-0B3D91?style=for-the-badge&logo=nasa&logoColor=white) | Open Science 101 · Open Science Essentials |
-
-[**View my verified Credly profile →**](https://www.credly.com/users/muhammed-nihal-parakkallil)
-
-## 05 / IN DEVELOPMENT
-
-- Developing practical SOC and incident response skills.
-- Refining the final-year AI-assisted SOC team prototype.
-- Exploring cloud security, network defence and cybersecurity research.
-- Building cyber-awareness tools accessible to students and the public.
+- Security operations, incident response and threat analysis.
+- Refining the final-year SOC prototype with my project team.
+- Exploring network and cloud security.
+- Developing cyber-awareness materials for students and the public.
 
 ---
 
 <div align="center">
 
-**BUILD · INVESTIGATE · DEFEND**
+![Build. Investigate. Defend.](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1300&color=39FF74&center=true&vCenter=true&width=480&height=42&lines=BUILD.+INVESTIGATE.+DEFEND.;SYSTEM+ONLINE+%2F%2F+KEEP+LEARNING)
 
-[GitHub](https://github.com/micropicanto?tab=repositories)  |  [LinkedIn](https://www.linkedin.com/in/muhammed-nihal-parakkallil-78a518292)  |  [Credly](https://www.credly.com/users/muhammed-nihal-parakkallil)
-
-<sub>END OF TRANSMISSION / MICROPICANTO</sub>
+<sub>MICROPICANTO / END OF TRANSMISSION</sub>
 
 </div>
