@@ -1,0 +1,43 @@
+name: Refresh profile
+on:
+  schedule:
+    - cron: '47 */6 * * *' # 00:17, 06:17, 12:17 and 18:17 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile.yml'
+      - 'scripts/render.mjs'
+      - 'scripts/stats.mjs'
+      - 'scripts/portrait.txt'
+      - 'scripts/icons.svg'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'micropicanto/micropicanto' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Render the desktop and mobile graphics from public activity
+        env:
+          PROFILE_API_TOKEN: ${{ github.token }}
+        run: node scripts/render.mjs --refresh
+      - name: Publish changed graphics to the profile only
+        run: |
+          git add -- scripts/stats.json assets/banner.svg assets/banner-mobile.svg assets/activity.svg assets/activity-mobile.svg
+          if git diff --cached --quiet; then
+            echo "The profile is up to date."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh public GitHub activity"
+          git push origin HEAD:main

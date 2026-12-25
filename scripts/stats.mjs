@@ -1,5 +1,5 @@
 // Count public, non-fork repositories owned by the profile. All times use IST.
-// The only network operations here are anonymous GETs for public GitHub data.
+// The only network operations here are GETs for public GitHub data.
 const owner = 'micropicanto'
 const extensions = {
   py:'Python', pyw:'Python', js:'JavaScript', jsx:'JavaScript', mjs:'JavaScript',
@@ -40,9 +40,10 @@ export function summarize(repos, time = new Date().toISOString()) {
 }
 
 async function get(path, emptyOK = false) {
-  const res = await fetch('https://api.github.com/' + path, {
-    headers: {'Accept': 'application/vnd.github+json', 'User-Agent': 'micropicanto-profile'}
-  })
+  const headers = {Accept: 'application/vnd.github+json', 'User-Agent': 'micropicanto-profile'}
+  // The profile workflow supplies its short-lived GitHub token for the API rate limit.
+  if (process.env.PROFILE_API_TOKEN) headers.Authorization = 'Bearer ' + process.env.PROFILE_API_TOKEN
+  const res = await fetch('https://api.github.com/' + path, {headers, signal: AbortSignal.timeout(30000)})
   if (res.status === 409 && emptyOK) {
     const error = await res.json()
     if (/repository is empty/i.test(error.message)) return []

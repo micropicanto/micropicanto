@@ -1,5 +1,11 @@
 # Profile graphics
 
+[Refresh profile](https://github.com/micropicanto/micropicanto/actions/workflows/profile.yml) runs every six hours at approximately 00:17, 06:17, 12:17 and 18:17 IST. It also runs when the generator changes or you select **Run workflow** on main. Project activity appears on the next successful refresh.
+
+The workflow reads public GitHub data and commits only changed graphics and their snapshot to the profile repository. Its bot commits are excluded from the author totals. It uses GitHub’s built-in token and needs no personal access token.
+
+## Manual builds
+
 Use Node.js 20 or newer from the repository root. The renderer has no package dependencies.
 
 - `node scripts/render.mjs` rebuilds both banner and activity layouts offline from the stored snapshot.
